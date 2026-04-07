@@ -1,0 +1,125 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #0d1b2a;
+  margin: 0;
+  padding: 0;
+}
+
+
+.container {
+  width: 900px;
+  margin: 40px auto;
+  background-color: #f2f2f2;
+}
+
+
+.header {
+  background-color: #6f8fa6;
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+
+.header h1 {
+  margin: 0;
+  font-size: 55px;
+  letter-spacing: 2px;
+}
+
+
+.header p {
+  margin: 5px 0 0 0;
+  font-size: 20px;
+}
+
+
+.content {
+  display: flex;
+  padding: 30px;
+  gap: 30px;
+}
+
+
+.image-box {
+  width: 300px;
+  height: 250px;
+  background: linear-gradient(#bcd6e6, #9fc3d6);
+  border-radius: 5px;
+}
+
+
+.text-section {
+  flex: 1;
+}
+
+
+
+.text-section h2 {
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;   /* THIS centers it */
+  font-size: 24px;
+}
+
+.text-section p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+
+nav {
+  background-color: #6f8fa6;
+  text-align: center;
+  padding: 10px;
+}
+
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-size: 14px;
+}
+
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.grid {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+
+.grid .box {
+  background: linear-gradient(#d8ecff, #a0d0a0);
+  height: 150px;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.grid .box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.grid .label {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #6f8fa6;
+  color: white;
+  padding: 6px 10px;
+  font-size: 11px;
+  border-radius: 12px;
+  width: 85%;        
+  text-align: center;
+  white-space: normal; 
+  line-height: 1.2;
+}
